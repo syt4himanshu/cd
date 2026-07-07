@@ -1,0 +1,3 @@
+# Intentionally bad: `notify` requires a STRING message, not a NUMBER.
+task "bad notify type":
+    notify 42

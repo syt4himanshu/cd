@@ -1,0 +1,5 @@
+# Intentionally bad: `unknown_var` is not `free_space` or any other
+# built-in, so referencing it is an undefined-identifier error.
+task "bad undefined identifier":
+    if unknown_var > 5GB:
+        notify "should never get here"

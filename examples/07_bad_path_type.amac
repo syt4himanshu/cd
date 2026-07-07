@@ -1,0 +1,4 @@
+# Intentionally bad: `copy`'s source must be a path (a STRING); free_space
+# is a SIZE and can never be a valid path argument.
+task "bad path type":
+    copy free_space to "~/Backup"

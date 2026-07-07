@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automac"
+version = "0.1.0"
+description = "A small, from-scratch compiler for a macOS automation DSL"
+requires-python = ">=3.11"
+
+[project.scripts]
+automac = "automac.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["automac*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

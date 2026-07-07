@@ -1,0 +1,6 @@
+# Intentionally broken: "5XB" is not a valid size unit (only KB/MB/GB/TB
+# are recognized), so the lexer should reject this with a clear, located
+# error instead of crashing.
+task "broken":
+    if free_space > 5XB:
+        notify "this should never lex successfully"

@@ -1,0 +1,5 @@
+# Intentionally bad: this lexes and parses fine, but the semantic analyzer
+# must reject it -- SIZE (free_space) and STRING are not comparable types.
+task "bad size vs string":
+    if free_space > "photos":
+        notify "should never get here"

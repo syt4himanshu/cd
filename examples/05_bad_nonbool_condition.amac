@@ -1,0 +1,5 @@
+# Intentionally bad: an `if` condition must be BOOL. AutoMac has no implicit
+# truthiness, so a bare SIZE literal is neither true nor false.
+task "bad non-bool condition":
+    if 5GB:
+        notify "should never get here"

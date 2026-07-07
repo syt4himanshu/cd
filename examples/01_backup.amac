@@ -1,0 +1,7 @@
+# Back up photos if there's enough free space, otherwise just say so.
+task "backup photos":
+    if exists("~/Pictures") and free_space > 5GB:
+        copy "~/Pictures" to "~/Backup"
+        notify "Backup complete"
+    else:
+        notify "Not enough space"

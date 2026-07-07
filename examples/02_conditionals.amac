@@ -1,0 +1,11 @@
+# Demonstrates nested boolean logic, "not", and a size comparison.
+task "clean downloads":
+    if exists("~/Downloads") and not exists("~/Downloads/.lock"):
+        move "~/Downloads/old_report.pdf" to "~/Archive"
+        notify "Cleaned up downloads"
+    else:
+        notify "Downloads folder is locked or missing"
+
+task "check space":
+    if free_space < 200MB:
+        notify "Low disk space"
